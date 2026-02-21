@@ -1,0 +1,9 @@
+/*
+!.gitignore
+
+CLAUDE.md
+!custom-docs/
+!plans/
+!skills/
+!.settings.json
+!.settings.local.json
