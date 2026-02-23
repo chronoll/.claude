@@ -1,9 +1,10 @@
 /*
 !.gitignore
 
-CLAUDE.md
+!CLAUDE.md
 !custom-docs/
 !plans/
+!plugins/
 !skills/
-!.settings.json
-!.settings.local.json
+!settings.json
+!settings.local.json
