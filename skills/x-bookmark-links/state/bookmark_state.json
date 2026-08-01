@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "cursor_status_id": "2058888585881989590",
+  "cursor_updated_at": "2026-05-25T22:16:04+00:00",
+  "last_successful_run_at": "2026-05-25T22:16:04+00:00",
+  "processed_posts": {
+    "2058810370580701308": {
+      "status_id": "2058810370580701308",
+      "post_url": "https://x.com/ashunar0/status/2058810370580701308",
+      "author_handle": "ashunar0",
+      "posted_at": "2026-05-25T07:20:17.000Z",
+      "recorded_at": "2026-05-25T11:21:10+00:00"
+    },
+    "2058759771914944889": {
+      "status_id": "2058759771914944889",
+      "post_url": "https://x.com/yuuki_cybozuQA/status/2058759771914944889",
+      "author_handle": "yuuki_cybozuQA",
+      "posted_at": "2026-05-25T03:59:14.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058681257555534131": {
+      "status_id": "2058681257555534131",
+      "post_url": "https://x.com/sigumataityouda/status/2058681257555534131",
+      "author_handle": "sigumataityouda",
+      "posted_at": "2026-05-24T22:47:14.000Z",
+      "recorded_at": "2026-05-25T11:21:10+00:00"
+    },
+    "2058787016096317863": {
+      "status_id": "2058787016096317863",
+      "post_url": "https://x.com/kosui_me/status/2058787016096317863",
+      "author_handle": "kosui_me",
+      "posted_at": "2026-05-25T05:47:29.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058848822336573666": {
+      "status_id": "2058848822336573666",
+      "post_url": "https://x.com/konifar/status/2058848822336573666",
+      "author_handle": "konifar",
+      "posted_at": "2026-05-25T09:53:05.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057662769630216394": {
+      "status_id": "2057662769630216394",
+      "post_url": "https://x.com/satoshoco/status/2057662769630216394",
+      "author_handle": "satoshoco",
+      "posted_at": "2026-05-22T03:20:08.000Z",
+      "recorded_at": "2026-05-25T11:21:10+00:00"
+    },
+    "2058774479246078195": {
+      "status_id": "2058774479246078195",
+      "post_url": "https://x.com/ockeghem/status/2058774479246078195",
+      "author_handle": "ockeghem",
+      "posted_at": "2026-05-25T04:57:40.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058470726521553127": {
+      "status_id": "2058470726521553127",
+      "post_url": "https://x.com/takanorisuzuki/status/2058470726521553127",
+      "author_handle": "takanorisuzuki",
+      "posted_at": "2026-05-24T08:50:40.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058488531291611266": {
+      "status_id": "2058488531291611266",
+      "post_url": "https://x.com/azukiazusa9/status/2058488531291611266",
+      "author_handle": "azukiazusa9",
+      "posted_at": "2026-05-24T10:01:25.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058096709591535664": {
+      "status_id": "2058096709591535664",
+      "post_url": "https://x.com/shamokit_y2323/status/2058096709591535664",
+      "author_handle": "shamokit_y2323",
+      "posted_at": "2026-05-23T08:04:27.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058058756743995807": {
+      "status_id": "2058058756743995807",
+      "post_url": "https://x.com/michimasa_suto/status/2058058756743995807",
+      "author_handle": "michimasa_suto",
+      "posted_at": "2026-05-23T05:33:39.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057632175378591861": {
+      "status_id": "2057632175378591861",
+      "post_url": "https://x.com/knkurokuro7/status/2057632175378591861",
+      "author_handle": "knkurokuro7",
+      "posted_at": "2026-05-22T01:18:34.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057782583250092103": {
+      "status_id": "2057782583250092103",
+      "post_url": "https://x.com/minorun365/status/2057782583250092103",
+      "author_handle": "minorun365",
+      "posted_at": "2026-05-22T11:16:14.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057704776318738895": {
+      "status_id": "2057704776318738895",
+      "post_url": "https://x.com/seriseri_55/status/2057704776318738895",
+      "author_handle": "seriseri_55",
+      "posted_at": "2026-05-22T06:07:03.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057396417929630015": {
+      "status_id": "2057396417929630015",
+      "post_url": "https://x.com/akfm_sato/status/2057396417929630015",
+      "author_handle": "akfm_sato",
+      "posted_at": "2026-05-21T09:41:45.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057421584051413481": {
+      "status_id": "2057421584051413481",
+      "post_url": "https://x.com/joe_yuzupi/status/2057421584051413481",
+      "author_handle": "joe_yuzupi",
+      "posted_at": "2026-05-21T11:21:45.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057434682762129471": {
+      "status_id": "2057434682762129471",
+      "post_url": "https://x.com/helloyuki_/status/2057434682762129471",
+      "author_handle": "helloyuki_",
+      "posted_at": "2026-05-21T12:13:48.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057363680308920360": {
+      "status_id": "2057363680308920360",
+      "post_url": "https://x.com/yoshiko_pg/status/2057363680308920360",
+      "author_handle": "yoshiko_pg",
+      "posted_at": "2026-05-21T07:31:40.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057300364563747218": {
+      "status_id": "2057300364563747218",
+      "post_url": "https://x.com/izutorishima/status/2057300364563747218",
+      "author_handle": "izutorishima",
+      "posted_at": "2026-05-21T03:20:04.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057285380186222745": {
+      "status_id": "2057285380186222745",
+      "post_url": "https://x.com/dani_avila7/status/2057285380186222745",
+      "author_handle": "dani_avila7",
+      "posted_at": "2026-05-21T02:20:31.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2058888585881989590": {
+      "status_id": "2058888585881989590",
+      "post_url": "https://x.com/satossi/status/2058888585881989590",
+      "author_handle": "satossi",
+      "posted_at": "2026-05-25T12:31:05.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057227367194431565": {
+      "status_id": "2057227367194431565",
+      "post_url": "https://x.com/iwashi86/status/2057227367194431565",
+      "author_handle": "iwashi86",
+      "posted_at": "2026-05-20T22:30:00.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    },
+    "2057102459882127370": {
+      "status_id": "2057102459882127370",
+      "post_url": "https://x.com/gyakuse/status/2057102459882127370",
+      "author_handle": "gyakuse",
+      "posted_at": "2026-05-20T14:13:40.000Z",
+      "recorded_at": "2026-05-25T22:16:04+00:00"
+    }
+  },
+  "processed_links": {
+    "https://t.co/gML43oz9IX": {
+      "title": "AIエージェントが毎回データを取りに行く設計の限界",
+      "page_title": "AIエージェントが毎回データを取りに行く設計の限界",
+      "original_url": "https://t.co/gML43oz9IX",
+      "external_url": "https://zenn.dev/knowledge_graph/articles/kg-agent-memory-first-design",
+      "status_id": "2058470726521553127",
+      "post_url": "https://x.com/takanorisuzuki/status/2058470726521553127",
+      "posted_at": "2026-05-24T08:50:40.000Z",
+      "notebook_id": "dd248466-4cd4-4133-a1fc-7aa2e9a52cc3",
+      "recorded_at": "2026-05-24T22:57:21+00:00",
+      "reason": "created"
+    },
+    "https://zenn.dev/knowledge_graph/articles/kg-agent-memory-first-design": {
+      "title": "AIエージェントが毎回データを取りに行く設計の限界",
+      "page_title": "AIエージェントが毎回データを取りに行く設計の限界",
+      "original_url": "https://t.co/gML43oz9IX",
+      "external_url": "https://zenn.dev/knowledge_graph/articles/kg-agent-memory-first-design",
+      "status_id": "2058470726521553127",
+      "post_url": "https://x.com/takanorisuzuki/status/2058470726521553127",
+      "posted_at": "2026-05-24T08:50:40.000Z",
+      "notebook_id": "dd248466-4cd4-4133-a1fc-7aa2e9a52cc3",
+      "recorded_at": "2026-05-24T22:57:21+00:00",
+      "reason": "created"
+    },
+    "https://github.com/google/eng-practices": {
+      "title": "GitHub - google/eng-practices: Google's Engineering Practices documentation · GitHub",
+      "page_title": "GitHub - google/eng-practices: Google's Engineering Practices documentation · GitHub",
+      "original_url": "https://t.co/OdaozRkMYn",
+      "external_url": "https://github.com/google/eng-practices",
+      "status_id": "2058186732760133852",
+      "post_url": "https://x.com/nini_incrypto_/status/2058186732760133852",
+      "posted_at": "2026-05-23T14:02:11.000Z",
+      "notebook_id": "354ae6d9-2b50-435c-b944-3b0c9e2661de",
+      "recorded_at": "2026-05-24T22:57:41+00:00",
+      "reason": "created"
+    },
+    "https://t.co/OdaozRkMYn": {
+      "title": "GitHub - google/eng-practices: Google's Engineering Practices documentation · GitHub",
+      "page_title": "GitHub - google/eng-practices: Google's Engineering Practices documentation · GitHub",
+      "original_url": "https://t.co/OdaozRkMYn",
+      "external_url": "https://github.com/google/eng-practices",
+      "status_id": "2058186732760133852",
+      "post_url": "https://x.com/nini_incrypto_/status/2058186732760133852",
+      "posted_at": "2026-05-23T14:02:11.000Z",
+      "notebook_id": "354ae6d9-2b50-435c-b944-3b0c9e2661de",
+      "recorded_at": "2026-05-24T22:57:41+00:00",
+      "reason": "created"
+    },
+    "https://azukiazusa.dev/blog/mcp-stateless": {
+      "title": "2026-07-28 MCP 仕様ではステートレスファーストになる",
+      "page_title": "2026-07-28 MCP 仕様ではステートレスファーストになる",
+      "original_url": "https://t.co/CBzgZSJkkQ",
+      "external_url": "https://azukiazusa.dev/blog/mcp-stateless/",
+      "status_id": "2058488531291611266",
+      "post_url": "https://x.com/azukiazusa9/status/2058488531291611266",
+      "posted_at": "2026-05-24T10:01:25.000Z",
+      "notebook_id": "58bf35e0-a836-459c-ad0b-b4bd08a71a69",
+      "recorded_at": "2026-05-24T22:57:56+00:00",
+      "reason": "created"
+    },
+    "https://t.co/CBzgZSJkkQ": {
+      "title": "2026-07-28 MCP 仕様ではステートレスファーストになる",
+      "page_title": "2026-07-28 MCP 仕様ではステートレスファーストになる",
+      "original_url": "https://t.co/CBzgZSJkkQ",
+      "external_url": "https://azukiazusa.dev/blog/mcp-stateless/",
+      "status_id": "2058488531291611266",
+      "post_url": "https://x.com/azukiazusa9/status/2058488531291611266",
+      "posted_at": "2026-05-24T10:01:25.000Z",
+      "notebook_id": "58bf35e0-a836-459c-ad0b-b4bd08a71a69",
+      "recorded_at": "2026-05-24T22:57:56+00:00",
+      "reason": "created"
+    },
+    "https://note.com/michelle0805/n/n8e97ab371752?magazine_key=me0da0dc94db9": {
+      "title": "「伝わるプロポーザルの書き方」に参加してきた話 〜採択側と人気登壇者が明かすCfPの構造〜｜Ken Miyamura",
+      "page_title": "「伝わるプロポーザルの書き方」に参加してきた話 〜採択側と人気登壇者が明かすCfPの構造〜｜Ken Miyamura",
+      "original_url": "https://note.com/michelle0805/n/n8e97ab371752?magazine_key=me0da0dc94db9",
+      "external_url": "https://note.com/michelle0805/n/n8e97ab371752?magazine_key=me0da0dc94db9",
+      "status_id": "2053746632160895277",
+      "post_url": "https://x.com/chellusam/status/2053746632160895277",
+      "posted_at": "2026-05-11T07:58:48.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://blog.takuros.net/entry/2026/05/11/080037": {
+      "title": "Chrome DevTools MCP が凄い。人類が「プログラムにやってほしかったこと」が簡単にできる時代がきた！！ - プログラマでありたい",
+      "page_title": "Chrome DevTools MCP が凄い。人類が「プログラムにやってほしかったこと」が簡単にできる時代がきた！！ - プログラマでありたい",
+      "original_url": "https://t.co/28da0uazTh",
+      "external_url": "https://blog.takuros.net/entry/2026/05/11/080037",
+      "status_id": "2053682367471198333",
+      "post_url": "https://x.com/dkfj/status/2053682367471198333",
+      "posted_at": "2026-05-11T03:43:26.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://t.co/28da0uazTh": {
+      "title": "Chrome DevTools MCP が凄い。人類が「プログラムにやってほしかったこと」が簡単にできる時代がきた！！ - プログラマでありたい",
+      "page_title": "Chrome DevTools MCP が凄い。人類が「プログラムにやってほしかったこと」が簡単にできる時代がきた！！ - プログラマでありたい",
+      "original_url": "https://t.co/28da0uazTh",
+      "external_url": "https://blog.takuros.net/entry/2026/05/11/080037",
+      "status_id": "2053682367471198333",
+      "post_url": "https://x.com/dkfj/status/2053682367471198333",
+      "posted_at": "2026-05-11T03:43:26.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/line": {
+      "title": "LINE | Hermes Agent",
+      "page_title": "LINE | Hermes Agent",
+      "original_url": "https://t.co/f8H8WkUE3p",
+      "external_url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/line",
+      "status_id": "2053646844052508749",
+      "post_url": "https://x.com/nukonuko/status/2053646844052508749",
+      "posted_at": "2026-05-11T01:22:17.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://t.co/f8H8WkUE3p": {
+      "title": "LINE | Hermes Agent",
+      "page_title": "LINE | Hermes Agent",
+      "original_url": "https://t.co/f8H8WkUE3p",
+      "external_url": "https://hermes-agent.nousresearch.com/docs/user-guide/messaging/line",
+      "status_id": "2053646844052508749",
+      "post_url": "https://x.com/nukonuko/status/2053646844052508749",
+      "posted_at": "2026-05-11T01:22:17.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://speakerdeck.com/kura04/xin-zu-1nian-mu-gatpacnican-jia-sitakotowokitukakenimdnnoweb-apiwoquan-bu-du-ndemita": {
+      "title": "新卒1年目がTPACに参加したことをきっかけにMDNのWeb APIを全部読んでみた。 - Speaker Deck",
+      "page_title": "新卒1年目がTPACに参加したことをきっかけにMDNのWeb APIを全部読んでみた。 - Speaker Deck",
+      "original_url": "https://speakerdeck.com/kura04/xin-zu-1nian-mu-gatpacnican-jia-sitakotowokitukakenimdnnoweb-apiwoquan-bu-du-ndemita",
+      "external_url": "https://speakerdeck.com/kura04/xin-zu-1nian-mu-gatpacnican-jia-sitakotowokitukakenimdnnoweb-apiwoquan-bu-du-ndemita",
+      "status_id": "2053035540421935132",
+      "post_url": "https://x.com/Kuracchi04/status/2053035540421935132",
+      "posted_at": "2026-05-09T08:53:11.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://speakerdeck.com/mugi_uno/help-site-renewal-with-ai": {
+      "title": "AIと乗り切った1,500ページ超のヘルプサイト基盤刷新とさらにその先の話 - Speaker Deck",
+      "page_title": "AIと乗り切った1,500ページ超のヘルプサイト基盤刷新とさらにその先の話 - Speaker Deck",
+      "original_url": "https://t.co/zRjZnANcWF",
+      "external_url": "https://speakerdeck.com/mugi_uno/help-site-renewal-with-ai",
+      "status_id": "2053010580794175776",
+      "post_url": "https://x.com/mugi_uno/status/2053010580794175776",
+      "posted_at": "2026-05-09T07:14:00.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://t.co/zRjZnANcWF": {
+      "title": "AIと乗り切った1,500ページ超のヘルプサイト基盤刷新とさらにその先の話 - Speaker Deck",
+      "page_title": "AIと乗り切った1,500ページ超のヘルプサイト基盤刷新とさらにその先の話 - Speaker Deck",
+      "original_url": "https://t.co/zRjZnANcWF",
+      "external_url": "https://speakerdeck.com/mugi_uno/help-site-renewal-with-ai",
+      "status_id": "2053010580794175776",
+      "post_url": "https://x.com/mugi_uno/status/2053010580794175776",
+      "posted_at": "2026-05-09T07:14:00.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    },
+    "https://zenn.dev/uehaj/articles/claude-code-fancy-html-hook": {
+      "title": "人間がMarkdownを書いたり修正しない時代に、Claude Code hookでドキュメントを自動でファンシーHTML化する",
+      "page_title": "人間がMarkdownを書いたり修正しない時代に、Claude Code hookでドキュメントを自動でファンシーHTML化する",
+      "original_url": "https://zenn.dev/uehaj/articles/claude-code-fancy-html-hook",
+      "external_url": "https://zenn.dev/uehaj/articles/claude-code-fancy-html-hook",
+      "status_id": "2053159513008803950",
+      "post_url": "https://x.com/uehaj/status/2053159513008803950",
+      "posted_at": "2026-05-09T17:05:48.000Z",
+      "notebook_id": null,
+      "recorded_at": "2026-05-25T00:56:31+00:00",
+      "reason": "existing-title"
+    }
+  },
+  "last_scan": {
+    "ran_at": "2026-05-25T22:16:04+00:00",
+    "stop_reason": "limit_reached",
+    "returned_posts": 20,
+    "newest_returned_status_id": "2058888585881989590",
+    "oldest_returned_status_id": "2057102459882127370"
+  }
+}

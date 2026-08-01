@@ -1,0 +1,23 @@
+{
+  "skill_name": "skill-explorer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "skill-creatorの使い方を教えて",
+      "expected_output": "skill-creatorのファイルツリー、各ファイル（SKILL.md, agents/, scripts/, eval-viewer/, references/, assets/）の役割説明、スキル作成→テスト→評価→改善の処理フロー図を含む包括的なドキュメント",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "pdfスキルのフローを見せて",
+      "expected_output": "pdfスキルのファイルツリー、scripts/内の各Pythonスクリプトの役割、reference.mdとforms.mdの用途、PDF処理の処理フロー図を含むドキュメント",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "webapp-testingってどういう仕組み？",
+      "expected_output": "webapp-testingのシンプルなファイルツリー、Playwright連携の仕組み、scripts/with_server.pyの役割、examples/の使用例の説明、テスト実行の処理フロー図",
+      "files": []
+    }
+  ]
+}

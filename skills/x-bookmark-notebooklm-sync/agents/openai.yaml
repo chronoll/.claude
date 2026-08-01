@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Bookmark NotebookLM Sync"
+  short_description: "Notion の X bookmark キューを NotebookLM 化"
+  default_prompt: "Use $x-bookmark-notebooklm-sync to read pending X bookmark rows from the Notion state database, create NotebookLM notebooks from them, and optionally request audio overviews."

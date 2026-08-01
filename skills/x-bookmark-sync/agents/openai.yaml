@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Bookmark Sync"
+  short_description: "Xブックマーク差分を Notion state DB に同期"
+  default_prompt: "Use $x-bookmark-sync to scan unprocessed X bookmarks since the saved cursor and sync new external links into the Notion state database without touching NotebookLM."

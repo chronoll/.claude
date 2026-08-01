@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Bookmark Links"
+  short_description: "Xブックマーク差分を Notion と NotebookLM まで順番に同期"
+  default_prompt: "Use $x-bookmark-links to scan unprocessed X bookmarks since the saved cursor, sync new external links into the Notion state database, remove the successfully synced posts from X bookmarks, and then create NotebookLM notebooks and optional audio overviews from the pending Notion rows."
